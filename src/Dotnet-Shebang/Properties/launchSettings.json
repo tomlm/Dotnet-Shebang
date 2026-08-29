@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Dotnet-Shebang": {
+      "commandName": "Project",
+      "commandLineArgs": "--register\r\n",
+      "workingDirectory": "c:\\win32bin"
+    }
+  }
+}
